@@ -1,0 +1,6 @@
+# Every issue goes through a template, so everyone sees the privacy warning.
+blank_issues_enabled: false
+contact_links:
+  - name: Casambi support (hardware, the Casambi app)
+    url: https://support.casambi.com
+    about: For your lights or the official Casambi app. Not for this Homey app — it is unofficial.
